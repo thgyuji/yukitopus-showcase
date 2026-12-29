@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yukitopus — Assistente Pessoal Privado para Android · YuLiNi Labs</title>
+  <meta name="description" content="Yukitopus é um assistente pessoal privado para Android: configura conversando, trabalha com seus arquivos, resolve tarefas em paralelo e pede confirmação antes de agir." />
+  <meta name="theme-color" content="#111214" />
+  <link rel="icon" href="assets/branding/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="Yukitopus — voltar ao início">
+        <img src="assets/branding/mark-dark.svg" alt="" width="28" height="28" />
+        <span class="wordmark">Yukitopus</span>
+        <span class="brand-owner">YuLiNi Labs</span>
+      </a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#na-pratica">Na prática</a>
+        <a href="#modos">Modos</a>
+        <a href="#telas">Telas</a>
+        <a href="#privacidade">Privacidade</a>
+        <a href="#lancamento" class="nav-cta">Google Play</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section id="topo" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow mono">YuLiNi Labs · Android · Em breve na Google Play</p>
+          <h1>Um assistente pessoal que trabalha com você no celular — sem abrir mão da sua privacidade.</h1>
+          <p class="lead">
+            Ele aprende seu jeito em uma conversa rápida, trabalha com seus arquivos e documentos direto no aparelho,
+            divide tarefas grandes em paralelo e pede sua aprovação antes de qualquer ação sensível.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#na-pratica">Ver exemplos de uso</a>
+            <a class="btn btn-secondary" href="#telas">Explorar as telas</a>
+          </div>
+
+          <ul class="trust-strip" aria-label="Pilares do produto">
+            <li>
+              <strong>Dados no seu aparelho</strong>
+              <span>Sem conta obrigatória em servidor próprio</span>
+            </li>
+            <li>
+              <strong>Abertura instantânea</strong>
+              <span>Interface leve e direta no dia a dia</span>
+            </li>
+            <li>
+              <strong>Você aprova antes de agir</strong>
+              <span>Confirmação humana em ações sensíveis</span>
+            </li>
+            <li>
+              <strong>Consumo transparente</strong>
+              <span>Acompanhe o custo de cada conversa</span>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="hero-media">
+          <div class="phone-frame">
+            <img
+              src="assets/screenshots/01-inicio.png"
+              alt="Tela inicial do aplicativo Yukitopus no Android, com saudação objetiva e três atalhos rápidos."
+              width="1080"
+              height="2400"
+            />
+          </div>
+          <figcaption class="mono">Aplicativo Android · Visual escuro de alto contraste</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="na-pratica" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow mono">01 · Na prática</p>
+          <h2>Exemplos reais de como usar no dia a dia.</h2>
+          <p class="section-intro">
+            Escolha uma situação abaixo para ver como uma conversa comum se transforma em ajuda concreta —
+            sem menus escondidos nem configurações complicadas.
+          </p>
+        </div>
+
+        <div class="scenario-layout">
+          <div class="scenario-tabs" role="tablist" aria-label="Exemplos de uso do Yukitopus">
+            <button type="button" class="scenario-tab" role="tab" id="tab-s1" aria-selected="true" aria-controls="panel-s1" tabindex="0">
+              <span class="mono idx">01</span>
+              <span>Comece conversando</span>
+            </button>
+            <button type="button" class="scenario-tab" role="tab" id="tab-s2" aria-selected="false" aria-controls="panel-s2" tabindex="-1">
+              <span class="mono idx">02</span>
+              <span>Retome conversas antigas</span>
+            </button>
+            <button type="button" class="scenario-tab" role="tab" id="tab-s3" aria-selected="false" aria-controls="panel-s3" tabindex="-1">
+              <span class="mono idx">03</span>
+              <span>Arquivos e PDFs no celular</span>
+            </button>
+            <button type="button" class="scenario-tab" role="tab" id="tab-s4" aria-selected="false" aria-controls="panel-s4" tabindex="-1">
+              <span class="mono idx">04</span>
+              <span>Tarefas grandes em paralelo</span>
+            </button>
+            <button type="button" class="scenario-tab" role="tab" id="tab-s5" aria-selected="false" aria-controls="panel-s5" tabindex="-1">
+              <span class="mono idx">05</span>
+              <span>Chat temporário 24 h</span>
+            </button>
+          </div>
+
+          <div class="scenario-panels">
+            <div id="panel-s1" class="scenario-panel" role="tabpanel" aria-labelledby="tab-s1">
+              <div class="panel-head">
+                <h3>Configure em 1 minuto, sem formulários</h3>
+                <span class="mode-badge mono">Modo Yuki</span>
+              </div>
+              <p class="panel-desc">
+                No primeiro acesso, você apenas responde a uma pergunta simples sobre como prefere ser chamado e o
+                estilo de resposta que gosta. Não precisa preencher dez campos antes de começar.
+              </p>
+              <div class="conversation" aria-label="Exemplo de conversa">
+                <div class="turn turn-assistant">
+                  <span class="turn-author mono">Yuki</span>
+                  <p>Oi! Para eu te ajudar melhor sem ficar repetindo o básico, como prefere ser chamado e qual idioma usa mais?</p>
+                </div>
+                <div class="turn turn-user">
+                  <span class="turn-author mono">Você</span>
+                  <p>Pode me chamar de Lucas. Falo português e inglês, prefiro respostas diretas e listas curtas.</p>
+                </div>
+                <div class="turn turn-assistant">
+                  <span class="turn-author mono">Yuki</span>
+                  <p>Anotado, Lucas. Vou responder de forma direta em português e usar inglês quando fizer sentido nas suas pesquisas.</p>
+                </div>
+              </div>
+            </div>
+
+            <div id="panel-s2" class="scenario-panel" role="tabpanel" aria-labelledby="tab-s2" hidden>
+              <div class="panel-head">
+                <h3>Encontre o que você decidiu semanas atrás</h3>
+                <span class="mode-badge mono">Modo Yuki</span>
+              </div>
+              <p class="panel-desc">
+                Quando você precisa lembrar de uma ideia ou decisão antiga, basta pedir. Ele procura no histórico
+                salvo no seu próprio aparelho apenas na hora em que isso faz diferença.
+              </p>
+              <div class="conversation" aria-label="Exemplo de conversa">
+                <div class="turn turn-user">
+                  <span class="turn-author mono">Você</span>
+                  <p>O que eu tinha escolhido para o roteiro da viagem que planejamos mês passado?</p>
+                </div>
+                <div class="turn turn-assistant">
+                  <span class="turn-author mono">Yuki</span>
+                  <p>Na conversa de planejamento, você definiu três dias em Florianópolis, hospedagem próxima ao centro e priorizou passeios ao ar livre pela manhã. Quer ajustar esse roteiro agora?</p>
+                </div>
+              </div>
+            </div>
+
+            <div id="panel-s3" class="scenario-panel" role="tabpanel" aria-labelledby="tab-s3" hidden>
+              <div class="panel-head">
+                <h3>Resuma documentos e organize sua pasta</h3>
+                <span class="mode-badge mono">Kyro Core (Direto)</span>
+              </div>
+              <p class="panel-desc">
+                Compartilhe apenas a pasta que quiser no celular. Peça para extrair pontos de um PDF, revisar uma
+                planilha ou criar um resumo organizado sem copiar e colar texto entre aplicativos.
+              </p>
+              <div class="conversation" aria-label="Exemplo de conversa">
+                <div class="turn turn-user">
+                  <span class="turn-author mono">Você</span>
+                  <p>Leia o contrato em PDF que coloquei na pasta autorizada e liste os prazos de renovação e multa.</p>
+                </div>
+                <div class="turn turn-assistant">
+                  <span class="turn-author mono">Kyro Core</span>
+                  <p>Li o documento de 14 páginas e separei três datas importantes: aviso prévio de 30 dias, reajuste anual em agosto e multa proporcional nos primeiros 12 meses. Quer que eu salve esse resumo em um arquivo novo?</p>
+                </div>
+              </div>
+            </div>
+
+            <div id="panel-s4" class="scenario-panel" role="tabpanel" aria-labelledby="tab-s4" hidden>
+              <div class="panel-head">
+                <h3>Divida um pedido grande sem perder tempo</h3>
+                <span class="mode-badge mono">Orquestrador (Equipe)</span>
+              </div>
+              <p class="panel-desc">
+                Quando a pergunta exige pesquisar fontes, checar números e montar uma comparação ao mesmo tempo, a
+                equipe trabalha em paralelo e entrega tudo consolidado em uma resposta clara.
+              </p>
+              <div class="conversation" aria-label="Exemplo de conversa">
+                <div class="turn turn-user">
+                  <span class="turn-author mono">Você</span>
+                  <p>Compare duas propostas de fornecedores da minha planilha, confira o custo anual total e destaque os riscos de cada uma.</p>
+                </div>
+                <div class="turn turn-assistant">
+                  <span class="turn-author mono">Orquestrador</span>
+                  <p>Frentes concluídas em paralelo: conferi os valores anuais na planilha, levantei os pontos de atenção dos prazos de entrega e consolidei um quadro final com recomendação objetiva.</p>
+                </div>
+              </div>
+            </div>
+
+            <div id="panel-s5" class="scenario-panel" role="tabpanel" aria-labelledby="tab-s5" hidden>
+              <div class="panel-head">
+                <h3>Converse sem deixar rastro no histórico</h3>
+                <span class="mode-badge mode-badge-warn mono">Modo Temporário (24 h)</span>
+              </div>
+              <p class="panel-desc">
+                Precisou tirar uma dúvida pontual ou testar uma ideia sem misturar com seus projetos? O chat temporário
+                começa zerado e desaparece automaticamente após 24 horas.
+              </p>
+              <div class="conversation" aria-label="Exemplo de conversa">
+                <div class="turn turn-user">
+                  <span class="turn-author mono">Você</span>
+                  <p>Escreva um rascunho rápido de mensagem avisando que vou me atrasar 15 minutos na reunião.</p>
+                </div>
+                <div class="turn turn-assistant">
+                  <span class="turn-author mono">Temporário · expira em 24 h</span>
+                  <p>Pronto! Aqui está uma opção curta e direta. Esta conversa não usa seu perfil, não salva memórias e será apagada sozinha em 24 horas.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="modos" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow mono">02 · Quatro modos</p>
+          <h2>O ritmo certo para cada momento.</h2>
+          <p class="section-intro">
+            Você escolhe como quer trabalhar em cada conversa — com um assistente mais próximo, execução direta,
+            trabalho em equipe ou privacidade temporária.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption class="sr-only">Comparativo de uso entre os quatro modos do Yukitopus</caption>
+            <thead>
+              <tr>
+                <th scope="col">Modo</th>
+                <th scope="col">Quando usar</th>
+                <th scope="col">Memória</th>
+                <th scope="col">Resultado para você</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Yuki</th>
+                <td>Dia a dia, ideias, planejamento e dúvidas abertas que merecem alinhamento.</td>
+                <td>Lembra seu perfil e retoma conversas anteriores quando você pede.</td>
+                <td>Respostas sob medida, menos repetição e mais clareza antes de agir.</td>
+              </tr>
+              <tr>
+                <th scope="row">Kyro Core (Direto)</th>
+                <td>Tarefas práticas com seus arquivos, documentos e rotinas no celular.</td>
+                <td>Usa apenas um resumo curto das suas preferências.</td>
+                <td>Execução direta e objetiva do pedido à entrega.</td>
+              </tr>
+              <tr>
+                <th scope="row">Orquestrador (Equipe)</th>
+                <td>Pedidos amplos que pedem pesquisa, análise e revisão ao mesmo tempo.</td>
+                <td>Coordena frentes em paralelo sob as regras que você definiu.</td>
+                <td>Visão consolidada em menos tempo, sem juntar tudo manualmente.</td>
+              </tr>
+              <tr>
+                <th scope="row">Modo Temporário (24 h)</th>
+                <td>Consultas avulsas, rascunhos e assuntos fora do seu contexto pessoal.</td>
+                <td>Nenhuma memória nem perfil pessoal.</td>
+                <td>Conversa limpa com limpeza automática em 24 horas.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="telas" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow mono">03 · O aplicativo por dentro</p>
+          <h2>Interface escura feita para leitura e uso com uma mão.</h2>
+          <p class="section-intro">
+            Sem distrações visuais, sem roxo genérico e sem poluição na tela. Toque em uma captura para ampliar.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="screen-card">
+            <button type="button" class="screen-trigger" data-index="0" aria-label="Ampliar captura: Tela inicial limpa">
+              <img src="assets/screenshots/01-inicio.png" alt="Tela inicial do Yukitopus com saudação clara e atalhos rápidos." width="1080" height="2400" loading="lazy" />
+            </button>
+            <figcaption>
+              <span class="mono step-num">01</span>
+              <strong>Tela inicial limpa</strong>
+              <span class="caption-desc">Atalhos rápidos para começar tarefas em um toque e barra de comando ao alcance do polegar.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card">
+            <button type="button" class="screen-trigger" data-index="1" aria-label="Ampliar captura: Perfil criado em conversa">
+              <img src="assets/screenshots/02-onboarding-conversa.png" alt="Conversa inicial onde o Yuki registra nome, idioma e preferências com aviso discreto de perfil salvo." width="1080" height="2400" loading="lazy" />
+            </button>
+            <figcaption>
+              <span class="mono step-num">02</span>
+              <strong>Perfil criado em conversa</strong>
+              <span class="caption-desc">Configuração inicial leve em formato de bate-papo, com confirmação imediata de perfil salvo.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card">
+            <button type="button" class="screen-trigger" data-index="2" aria-label="Ampliar captura: Chat temporário de 24 horas">
+              <img src="assets/screenshots/03-chat-temporario.png" alt="Modo temporário mostrando faixa âmbar superior informando que não há memórias e que a conversa expira em 23 horas." width="1080" height="2400" loading="lazy" />
+            </button>
+            <figcaption>
+              <span class="mono step-num">03</span>
+              <strong>Chat temporário de 24 horas</strong>
+              <span class="caption-desc">Faixa âmbar visível o tempo todo lembrando que a sessão não guarda memórias e oferece apagar na hora.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card">
+            <button type="button" class="screen-trigger" data-index="3" aria-label="Ampliar captura: Conversas e temporários organizados">
+              <img src="assets/screenshots/04-organizacao-drawer.png" alt="Menu lateral separando conversas normais e aba de temporários com contagem regressiva e botão Limpar tudo." width="1080" height="2400" loading="lazy" />
+            </button>
+            <figcaption>
+              <span class="mono step-num">04</span>
+              <strong>Tudo separado e fácil de achar</strong>
+              <span class="caption-desc">Abas distintas para conversas fixas e temporárias, com contagem regressiva e limpeza em um toque.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacidade" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow mono">04 · Privacidade, controle e transparência</p>
+          <h2>Feito para você saber exatamente o que acontece.</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar">
+            <h3>Aprovação antes de ações sensíveis</h3>
+            <p>
+              Sempre que uma tarefa envolve enviar informação sensível ou alterar algo importante, o aplicativo pausa
+              e mostra claramente o que será feito para você decidir com um toque.
+            </p>
+          </article>
+          <article class="pillar">
+            <h3>Seus dados ficam com você</h3>
+            <p>
+              Histórico, preferências e acesso às pastas autorizadas ficam guardados no próprio aparelho. Você escolhe
+              quais arquivos o aplicativo pode ler e pode apagar tudo quando quiser.
+            </p>
+          </article>
+          <article class="pillar">
+            <h3>Sua chave, seu controle de gasto</h3>
+            <p>
+              Conecte sua própria chave OpenRouter sem depender de mensalidade escondida. O custo de cada conversa
+              aparece em tempo real e você decide se quer continuar em tarefas longas.
+            </p>
+          </article>
+          <article class="pillar">
+            <h3>Leve e fluido no dia a dia</h3>
+            <p>
+              Sem animações pesadas nem telas poluídas. Construído para abrir rápido, responder com fluidez e manter
+              boa experiência mesmo em celulares mais modestos.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="lancamento" class="section">
+      <div class="container launch-box">
+        <div>
+          <p class="eyebrow mono">05 · Próximos passos</p>
+          <h2>Em preparação para a Google Play Store.</h2>
+          <p class="section-intro">
+            O Yukitopus está em etapa final de preparação para lançamento fechado no Android pela <strong>YuLiNi Labs</strong>.
+            No horizonte do produto estão um espaço visual para organizar memórias e rotinas e, mais adiante, uma versão
+            dedicada para computador mantendo tudo o que você salvou portável.
+          </p>
+        </div>
+        <div class="launch-actions">
+          <a class="btn btn-primary" href="#na-pratica">Rever exemplos de uso</a>
+          <a class="btn btn-secondary" href="https://github.com/thgyuji/yukitopus-showcase">Ver repositório da vitrine</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/branding/lockup-dark.svg" alt="Yukitopus" width="176" height="44" />
+        <p class="footnote">
+          Yukitopus é um produto proprietário da <strong>YuLiNi Labs</strong>.
+          Todos os direitos reservados © 2026 YuLiNi Labs.
+        </p>
+      </div>
+      <div class="footer-links mono">
+        <a href="#na-pratica">Na prática</a>
+        <a href="#modos">Modos</a>
+        <a href="#telas">Telas</a>
+        <a href="#privacidade">Privacidade</a>
+        <a href="#topo">Voltar ao topo</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-content">
+      <div class="lightbox-bar">
+        <span id="lightbox-title" class="mono">Captura</span>
+        <div class="lightbox-controls">
+          <button type="button" class="btn btn-secondary btn-sm" id="lb-prev" aria-label="Captura anterior">Anterior</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="lb-next" aria-label="Próxima captura">Próxima</button>
+          <button type="button" class="btn btn-primary btn-sm" id="lb-close" aria-label="Fechar imagem ampliada">Fechar</button>
+        </div>
+      </div>
+      <img id="lightbox-img" src="assets/screenshots/01-inicio.png" alt="" />
+      <p id="lightbox-caption" class="footnote"></p>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
