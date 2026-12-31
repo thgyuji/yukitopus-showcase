@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Yukitopus — Assistente Pessoal Privado para Android · YuLiNi Labs</title>
-  <meta name="description" content="Yukitopus é um assistente pessoal privado para Android: mantém contexto vivo entre conversas, organiza seu acervo por temas, protege com FlowGuard e pede confirmação antes de agir." />
+  <meta name="description" content="Yukitopus é um assistente pessoal privado para Android: mantém contexto vivo entre conversas, organiza memórias em um mapa visual interativo, acompanha custos em tempo real, protege com FlowGuard e pede sua confirmação antes de agir." />
   <meta name="theme-color" content="#111214" />
   <link rel="icon" href="assets/branding/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -24,6 +24,7 @@
       </a>
       <nav class="site-nav" aria-label="Navegação principal">
         <a href="#na-pratica">Na prática</a>
+        <a href="#exemplos">Exemplos</a>
         <a href="#modos">Modos</a>
         <a href="#telas">Telas</a>
         <a href="#seguranca">Segurança</a>
@@ -39,14 +40,14 @@
           <p class="eyebrow mono">YuLiNi Labs · Android · Em breve na Google Play</p>
           <h1>Um assistente pessoal que acompanha o seu contexto no celular — com segurança e controle real.</h1>
           <p class="lead">
-            Configure apenas o básico no primeiro acesso e deixe o Yukitopus manter um contexto vivo das suas conversas
-            e projetos, buscar detalhes antigos por tema só quando precisa, trabalhar com seus arquivos e pedir sua
-            aprovação antes de qualquer ação sensível.
+            Configure só o básico em uma conversa rápida e deixe o Yukitopus acompanhar o fio dos seus projetos,
+            resgatar decisões antigas por tema, trabalhar com PDFs e planilhas, mostrar seus gastos em tempo real e
+            pedir sua aprovação antes de qualquer ação sensível.
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#na-pratica">Ver exemplos de uso</a>
-            <a class="btn btn-secondary" href="#seguranca">Conhecer FlowGuard e testes</a>
+            <a class="btn btn-primary" href="#na-pratica">Ver casos de uso</a>
+            <a class="btn btn-secondary" href="#exemplos">Explorar exemplos de tarefas</a>
           </div>
 
           <ul class="trust-strip" aria-label="Pilares verificados do produto">
@@ -55,16 +56,16 @@
               <span>Sem conta obrigatória em servidor próprio</span>
             </li>
             <li>
-              <strong>Abertura em ~0,5 s</strong>
-              <span>538 ms medidos no build otimizado</span>
+              <strong>Abertura em ~0,56 s</strong>
+              <span>558 ms no build otimizado (9,48 MiB)</span>
             </li>
             <li>
               <strong>Proteção FlowGuard</strong>
               <span>Você aprova antes de ações sensíveis</span>
             </li>
             <li>
-              <strong>Validação 12/12 PASS</strong>
-              <span>144 testes de lógica e 22 no Android 15</span>
+              <strong>Validação 11/11 PASS</strong>
+              <span>178 testes de lógica e 31 no Android 15</span>
             </li>
           </ul>
         </div>
@@ -73,12 +74,12 @@
           <div class="phone-frame">
             <img
               src="assets/screenshots/01-inicio.png"
-              alt="Tela inicial do aplicativo Yukitopus no Android, com saudação objetiva e três atalhos rápidos."
+              alt="Tela inicial do aplicativo Yukitopus no Android, com saudação objetiva, contagem de rotinas e memórias ativas e três atalhos rápidos."
               width="1080"
               height="2400"
             />
           </div>
-          <figcaption class="mono">Aplicativo Android · Visual escuro de alto contraste</figcaption>
+          <figcaption class="mono">Aplicativo Android · Paleta escura de alto contraste</figcaption>
         </figure>
       </div>
     </section>
@@ -87,15 +88,15 @@
       <div class="container">
         <div class="section-head">
           <p class="eyebrow mono">01 · Na prática</p>
-          <h2>Exemplos reais de como usar no dia a dia.</h2>
+          <h2>Sete situações reais em que o Yukitopus resolve o dia a dia.</h2>
           <p class="section-intro">
-            Escolha uma situação abaixo para ver como o aplicativo mantém continuidade entre conversas e entrega ajuda
-            concreta — sem formulários longos nem configuração complexa.
+            Navegue pelos casos abaixo para ver como o aplicativo mantém continuidade entre conversas, lida com tarefas
+            complexas e protege sua privacidade sem formulários longos.
           </p>
         </div>
 
         <div class="scenario-layout">
-          <div class="scenario-tabs" role="tablist" aria-label="Exemplos de uso do Yukitopus">
+          <div class="scenario-tabs" role="tablist" aria-label="Casos de uso do Yukitopus">
             <button type="button" class="scenario-tab" role="tab" id="tab-s1" aria-selected="true" aria-controls="panel-s1" tabindex="0">
               <span class="mono idx">01</span>
               <span>Início leve, memória viva</span>
@@ -106,14 +107,22 @@
             </button>
             <button type="button" class="scenario-tab" role="tab" id="tab-s3" aria-selected="false" aria-controls="panel-s3" tabindex="-1">
               <span class="mono idx">03</span>
-              <span>Arquivos e PDFs no celular</span>
+              <span>PDFs, planilhas e pastas</span>
             </button>
             <button type="button" class="scenario-tab" role="tab" id="tab-s4" aria-selected="false" aria-controls="panel-s4" tabindex="-1">
               <span class="mono idx">04</span>
-              <span>Tarefas grandes em paralelo</span>
+              <span>Projetos em paralelo</span>
             </button>
             <button type="button" class="scenario-tab" role="tab" id="tab-s5" aria-selected="false" aria-controls="panel-s5" tabindex="-1">
               <span class="mono idx">05</span>
+              <span>Ajuste sem interromper</span>
+            </button>
+            <button type="button" class="scenario-tab" role="tab" id="tab-s6" aria-selected="false" aria-controls="panel-s6" tabindex="-1">
+              <span class="mono idx">06</span>
+              <span>Palácio de Memórias</span>
+            </button>
+            <button type="button" class="scenario-tab" role="tab" id="tab-s7" aria-selected="false" aria-controls="panel-s7" tabindex="-1">
+              <span class="mono idx">07</span>
               <span>Chat temporário 24 h</span>
             </button>
           </div>
@@ -121,131 +130,279 @@
           <div class="scenario-panels">
             <div id="panel-s1" class="scenario-panel" role="tabpanel" aria-labelledby="tab-s1">
               <div class="panel-head">
-                <h3>Configure só o básico — ele aprende com o uso</h3>
-                <span class="mode-badge mono">Modo Yuki</span>
+                <h3>Configure só o básico — ele acompanha seu ritmo</h3>
+                <span class="mode-badge mono">Yuki Agent</span>
               </div>
               <p class="panel-desc">
-                No primeiro acesso você define nome, idioma e estilo em uma troca rápida. Depois disso, o Yuki acompanha
-                e resume automaticamente o contexto das suas conversas recentes para não começar do zero toda vez.
+                No primeiro acesso você define nome, idioma e estilo em uma conversa rápida. Depois disso, o Yuki resume
+                e mantém vivo o contexto dos seus projetos recentes para que cada nova conversa continue de onde parou.
               </p>
               <div class="conversation" aria-label="Exemplo de conversa">
                 <div class="turn turn-assistant">
                   <span class="turn-author mono">Yuki</span>
-                  <p>Oi! Vamos definir só o básico agora — depois vou acompanhando o contexto das suas conversas automaticamente. Como prefere ser chamado?</p>
+                  <p>Oi! Vamos definir só o básico agora — depois vou acompanhando suas conversas automaticamente. Como prefere ser chamado?</p>
                 </div>
                 <div class="turn turn-user">
                   <span class="turn-author mono">Você</span>
-                  <p>Lucas. Falo português e inglês e prefiro respostas diretas.</p>
+                  <p>Lucas. Falo português e inglês, e prefiro respostas diretas sem rodeios.</p>
                 </div>
                 <div class="turn turn-assistant">
                   <span class="turn-author mono">Yuki</span>
-                  <p>Fechado, Lucas. Nos próximos dias já vou manter o fio dos seus projetos ativos sem ficar repetindo perguntas básicas.</p>
+                  <p>Fechado, Lucas. Já guardei seu estilo e vou manter o fio das suas decisões recentes sem repetir perguntas básicas.</p>
                 </div>
               </div>
+              <p class="panel-outcome">
+                <strong>Resultado prático:</strong> menos tempo reexplicando contexto e respostas alinhadas ao seu jeito desde a primeira mensagem.
+              </p>
             </div>
 
             <div id="panel-s2" class="scenario-panel" role="tabpanel" aria-labelledby="tab-s2" hidden>
               <div class="panel-head">
-                <h3>Acervo organizado por temas e palavras-chave</h3>
-                <span class="mode-badge mono">Modo Yuki</span>
+                <h3>Resgate decisões antigas por tema, só quando precisa</h3>
+                <span class="mode-badge mono">Yuki Agent</span>
               </div>
               <p class="panel-desc">
-                Mesmo com dezenas de conversas e notas acumuladas, um índice compacto ajuda a encontrar rapidamente o
-                assunto certo — e avisa quando uma informação é antiga para você confirmar antes de usar.
+                Mesmo com dezenas de conversas e notas guardadas, um índice compacto ajuda o assistente a localizar
+                rapidamente o assunto certo — sem sobrecarregar cada pergunta e sinalizando quando algo pode estar antigo.
               </p>
               <div class="conversation" aria-label="Exemplo de conversa">
                 <div class="turn turn-user">
                   <span class="turn-author mono">Você</span>
-                  <p>O que eu tinha decidido sobre o roteiro da viagem no mês passado?</p>
+                  <p>O que eu tinha fechado sobre o roteiro da viagem no mês passado?</p>
                 </div>
                 <div class="turn turn-assistant">
                   <span class="turn-author mono">Yuki</span>
-                  <p>Encontrei na conversa de planejamento: três dias em Florianópolis, hospedagem próxima ao centro e passeios pela manhã. Como essa anotação tem mais de 30 dias, quer confirmar se o plano continua igual?</p>
+                  <p>Encontrei na sua nota anterior: três dias em Florianópolis, hospedagem próxima ao centro e passeios pela manhã. Como essa decisão tem mais de 30 dias, quer confirmar se o plano continua valendo?</p>
                 </div>
               </div>
+              <p class="panel-outcome">
+                <strong>Resultado prático:</strong> memória confiável de longo prazo sem misturar assuntos antigos com o que importa hoje.
+              </p>
             </div>
 
             <div id="panel-s3" class="scenario-panel" role="tabpanel" aria-labelledby="tab-s3" hidden>
               <div class="panel-head">
-                <h3>Resuma documentos e organize sua pasta</h3>
-                <span class="mode-badge mono">Kyro Core (Direto)</span>
+                <h3>Leia contratos, cruze planilhas e gere relatórios</h3>
+                <span class="mode-badge mono">Normal</span>
               </div>
               <p class="panel-desc">
-                Compartilhe apenas a pasta que quiser no celular. Peça para extrair pontos de um PDF, revisar uma
-                planilha ou criar um resumo organizado sem copiar e colar texto entre aplicativos.
+                Autorize apenas a pasta que quiser no celular. Peça para extrair cláusulas de um PDF, conferir números de
+                uma planilha ou salvar um resumo estruturado diretamente no aparelho, sem copiar e colar entre aplicativos.
               </p>
               <div class="conversation" aria-label="Exemplo de conversa">
                 <div class="turn turn-user">
                   <span class="turn-author mono">Você</span>
-                  <p>Leia o contrato em PDF na pasta autorizada e liste os prazos de renovação e multa.</p>
+                  <p>Leia o contrato em PDF e a planilha de vendas na pasta autorizada. Entregue um quadro com riscos de prazo e reajuste.</p>
                 </div>
                 <div class="turn turn-assistant">
-                  <span class="turn-author mono">Kyro Core</span>
-                  <p>Separei três pontos do documento de 14 páginas: aviso prévio de 30 dias, reajuste anual em agosto e multa proporcional nos primeiros 12 meses. Quer que eu salve esse resumo em um arquivo novo?</p>
+                  <span class="turn-author mono">Normal · 4 ações concluídas</span>
+                  <p>Cruzei o documento de 12 páginas com os 48 registros da planilha: o volume ficou 15% acima da meta, mas o prazo médio atrasou 4 dias úteis e o reajuste pede atenção antes de 15/02. Salvei o resumo completo na sua pasta.</p>
                 </div>
               </div>
+              <p class="panel-outcome">
+                <strong>Resultado prático:</strong> análise fiel aos seus arquivos reais em um único pedido, mantendo tudo no seu celular.
+              </p>
             </div>
 
             <div id="panel-s4" class="scenario-panel" role="tabpanel" aria-labelledby="tab-s4" hidden>
               <div class="panel-head">
-                <h3>Divida um pedido grande sem perder tempo</h3>
-                <span class="mode-badge mono">Orquestrador (Equipe)</span>
+                <h3>Divida pedidos amplos em frentes paralelas</h3>
+                <span class="mode-badge mono">Orquestrador</span>
               </div>
               <p class="panel-desc">
-                Quando a tarefa exige pesquisar fontes, checar números e comparar opções ao mesmo tempo, o modo
-                Orquestrador coordena frentes paralelas seguindo seu fluxo e entrega tudo consolidado.
+                Quando a entrega exige pesquisar fontes, checar números e comparar alternativas ao mesmo tempo, o modo
+                Orquestrador planeja o trabalho, distribui tarefas estruturadas para até quatro frentes em paralelo e
+                consolida o resultado revisado.
               </p>
               <div class="conversation" aria-label="Exemplo de conversa">
                 <div class="turn turn-user">
                   <span class="turn-author mono">Você</span>
-                  <p>Compare duas propostas de fornecedores da minha planilha, confira o custo anual total e destaque os riscos de cada uma.</p>
+                  <p>Compare as duas propostas de fornecedores da pasta, cheque o custo anual total e aponte o melhor cenário com prós e contras.</p>
                 </div>
                 <div class="turn turn-assistant">
                   <span class="turn-author mono">Orquestrador</span>
-                  <p>Frentes concluídas em paralelo: conferi os valores anuais na planilha, levantei os pontos de atenção nos prazos de entrega e consolidei um quadro final com recomendação objetiva.</p>
+                  <p>Coordenei as análises em paralelo, conferi prazos, reajustes e cláusulas de rescisão e consolidei um quadro comparativo final com três recomendações imediatas para negociação.</p>
                 </div>
               </div>
+              <p class="panel-outcome">
+                <strong>Resultado prático:</strong> tarefas complexas entregues de forma organizada e revisada, sem você precisar juntar pedaços à mão.
+              </p>
             </div>
 
             <div id="panel-s5" class="scenario-panel" role="tabpanel" aria-labelledby="tab-s5" hidden>
               <div class="panel-head">
-                <h3>Converse sem deixar rastro no histórico</h3>
-                <span class="mode-badge mode-badge-warn mono">Modo Temporário (24 h)</span>
+                <h3>Envie ajustes no meio de uma tarefa sem perder progresso</h3>
+                <span class="mode-badge mono">Normal</span>
               </div>
               <p class="panel-desc">
-                Precisou tirar uma dúvida pontual ou testar uma ideia sem misturar com seus projetos? O chat temporário
-                começa zerado, não entra no acervo e desaparece automaticamente após 24 horas.
+                Lembrou de um critério novo enquanto o assistente ainda está trabalhando? Envie a mensagem normalmente:
+                ela entra na fila organizada do turno atual e é aplicada assim que a etapa em andamento conclui, sem
+                cancelar nem reiniciar o que já foi feito.
+              </p>
+              <div class="conversation" aria-label="Exemplo de conversa">
+                <div class="turn turn-assistant">
+                  <span class="turn-author mono">Assistente · em execução</span>
+                  <p>Revisando a planilha de despesas e montando os totais por categoria…</p>
+                </div>
+                <div class="turn turn-user">
+                  <span class="turn-author mono">Você · na fila (1)</span>
+                  <p>Inclua também uma coluna separando despesas fixas de variáveis.</p>
+                </div>
+                <div class="turn turn-assistant">
+                  <span class="turn-author mono">Assistente</span>
+                  <p>Pronto! Incorporei o ajuste na mesma entrega, separando gastos fixos e variáveis antes de fechar o quadro final.</p>
+                </div>
+              </div>
+              <p class="panel-outcome">
+                <strong>Resultado prático:</strong> correção de rota natural durante execuções longas, sem desperdiçar tempo nem refazer etapas.
+              </p>
+            </div>
+
+            <div id="panel-s6" class="scenario-panel" role="tabpanel" aria-labelledby="tab-s6" hidden>
+              <div class="panel-head">
+                <h3>Explore e conecte o que o assistente sabe no Palácio de Memórias</h3>
+                <span class="mode-badge mono">Yuki Agent</span>
+              </div>
+              <p class="panel-desc">
+                Suas memórias e rotinas reutilizáveis aparecem em um mapa visual interativo com física leve ao arrastar.
+                Você pode filtrar por frente de uso, criar ou remover ligações com um gesto e decidir exatamente o que
+                permanece salvo no aparelho.
+              </p>
+              <div class="conversation" aria-label="Exemplo de organização">
+                <div class="turn turn-user">
+                  <span class="turn-author mono">No mapa</span>
+                  <p>Você arrasta a nota "Lançamento do site" perto de "Padrão de entrega em Markdown" para revisar conexões e cria um filtro só com o contexto do Yuki.</p>
+                </div>
+                <div class="turn turn-assistant">
+                  <span class="turn-author mono">Palácio de Memórias</span>
+                  <p>7 itens organizados em mapa e lista, com ligações manuais e automáticas bem distintas — tudo editável, exportável e removível quando você quiser.</p>
+                </div>
+              </div>
+              <p class="panel-outcome">
+                <strong>Resultado prático:</strong> transparência total sobre a memória do assistente, sem "caixa-preta" nem acúmulo fora de controle.
+              </p>
+            </div>
+
+            <div id="panel-s7" class="scenario-panel" role="tabpanel" aria-labelledby="tab-s7" hidden>
+              <div class="panel-head">
+                <h3>Converse sem deixar rastro no seu histórico</h3>
+                <span class="mode-badge mode-badge-warn mono">Chat temporário · 24 h</span>
+              </div>
+              <p class="panel-desc">
+                Precisa revisar uma proposta confidencial, testar uma ideia ou redigir um aviso rápido fora do seu perfil?
+                O chat temporário começa zerado, roteia com retenção zero e processamento protegido (ZDR + TEE) por padrão
+                e expira automaticamente após 24 horas — ou na hora, com um toque.
               </p>
               <div class="conversation" aria-label="Exemplo de conversa">
                 <div class="turn turn-user">
                   <span class="turn-author mono">Você</span>
-                  <p>Escreva um rascunho rápido de mensagem avisando que vou me atrasar 15 minutos na reunião.</p>
+                  <p>Resuma em três tópicos os pontos sensíveis desta proposta antes de eu responder o cliente.</p>
                 </div>
                 <div class="turn turn-assistant">
                   <span class="turn-author mono">Temporário · expira em 24 h</span>
-                  <p>Pronto! Aqui está uma opção curta e direta. Esta conversa não usa seu perfil, não salva memórias e será apagada sozinha em 24 horas.</p>
+                  <p>Aqui estão os três pontos de atenção: prazo de exclusividade, pagamento em marcos e aviso prévio de rescisão. Esta conversa não entra nas suas memórias e será removida em até 24 horas.</p>
                 </div>
               </div>
+              <p class="panel-outcome">
+                <strong>Resultado prático:</strong> privacidade prática para assuntos pontuais sem misturar contexto nem exigir limpeza manual.
+              </p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="modos" class="section section-alt">
+    <section id="exemplos" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow mono">02 · Quatro modos</p>
-          <h2>O ritmo certo para cada momento.</h2>
+          <p class="eyebrow mono">02 · Exemplos de tarefas</p>
+          <h2>Pedidos prontos para o que acontece de verdade no celular.</h2>
           <p class="section-intro">
-            Você escolhe como trabalhar em cada conversa — continuidade pessoal, execução direta, trabalho em equipe ou
-            privacidade temporária.
+            Oito exemplos concretos mostrando o tipo de pedido que você pode mandar hoje, o modo mais indicado e a
+            entrega esperada em cada caso.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table examples-table">
+            <caption class="sr-only">Oito exemplos de tarefas práticas no Yukitopus</caption>
+            <thead>
+              <tr>
+                <th scope="col">Categoria</th>
+                <th scope="col">Exemplo de pedido</th>
+                <th scope="col">Modo indicado</th>
+                <th scope="col">Entrega prática</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">E-mails e mensagens</th>
+                <td>"Deixe este e-mail de proposta mais direto em 4 linhas, mantendo tom cordial."</td>
+                <td class="mono">Normal</td>
+                <td>Texto pronto para copiar e enviar, destacando escopo, prazo e próximo passo.</td>
+              </tr>
+              <tr>
+                <th scope="row">PDFs e contratos</th>
+                <td>"Leia contrato_fornecedor_2026.pdf e liste prazos, multas e data de reajuste."</td>
+                <td class="mono">Normal</td>
+                <td>Resumo objetivo com cláusulas críticas e alerta de vencimento antes de assinar.</td>
+              </tr>
+              <tr>
+                <th scope="row">Planilhas e finanças</th>
+                <td>"Cruze vendas_q4.csv com a meta trimestral e aponte o que ficou acima ou abaixo."</td>
+                <td class="mono">Normal</td>
+                <td>Quadro comparativo enxuto com desvios reais e recomendação de ação.</td>
+              </tr>
+              <tr>
+                <th scope="row">Comparação complexa</th>
+                <td>"Compare duas propostas na pasta, cheque custo anual e destaque riscos de prazo."</td>
+                <td class="mono">Orquestrador</td>
+                <td>Análise paralela revisada em um único relatório comparativo pronto para decisão.</td>
+              </tr>
+              <tr>
+                <th scope="row">Resgate de contexto</th>
+                <td>"O que combinamos sobre o lançamento do site na semana passada?"</td>
+                <td class="mono">Yuki Agent</td>
+                <td>Recuperação sob demanda das decisões salvas, com aviso caso algo esteja antigo.</td>
+              </tr>
+              <tr>
+                <th scope="row">Organização de rotina</th>
+                <td>"Transforme este projeto em etapas semanais usando meu checklist de entrega."</td>
+                <td class="mono">Yuki Agent</td>
+                <td>Plano claro em passos pequenos seguindo suas preferências já aprendidas.</td>
+              </tr>
+              <tr>
+                <th scope="row">Rascunho confidencial</th>
+                <td>"Aponte os 3 pontos sensíveis desta proposta sem salvar no meu histórico."</td>
+                <td class="mono">Temporário (24 h)</td>
+                <td>Revisão isolada, sem memórias, com ZDR + TEE e expiração automática em 24 horas.</td>
+              </tr>
+              <tr>
+                <th scope="row">Controle de gastos</th>
+                <td>"Quanto gastei nos últimos 7 dias e qual modo teve maior reaproveitamento?"</td>
+                <td class="mono">Painel de uso</td>
+                <td>Total gasto, tokens processados e barra de aproveitamento filtrados por período e modo.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="modos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow mono">03 · Quatro modos</p>
+          <h2>O ritmo certo para cada conversa.</h2>
+          <p class="section-intro">
+            Troque de modo a qualquer momento em um toque — continuidade pessoal, execução direta, frentes em paralelo
+            ou privacidade temporária.
           </p>
         </div>
 
         <div class="table-wrap">
           <table class="data-table">
-            <caption class="sr-only">Comparativo de uso entre os quatro modos do Yukitopus</caption>
+            <caption class="sr-only">Comparativo entre os quatro modos de execução do Yukitopus</caption>
             <thead>
               <tr>
                 <th scope="col">Modo</th>
@@ -256,28 +413,28 @@
             </thead>
             <tbody>
               <tr>
-                <th scope="row">Yuki</th>
-                <td>Dia a dia, ideias, planejamento e decisões que pedem alinhamento.</td>
-                <td>Perfil inicial, contexto vivo compactado entre conversas e busca sob demanda por tema.</td>
-                <td>Continuidade natural sem repetir o óbvio a cada novo chat.</td>
+                <th scope="row">Yuki Agent</th>
+                <td>Dia a dia, ideias, planejamento e decisões que pedem alinhamento rápido.</td>
+                <td>Perfil inicial, contexto vivo compactado entre sessões e busca sob demanda por tema.</td>
+                <td>Continuidade natural sem repetir o óbvio a cada nova conversa.</td>
               </tr>
               <tr>
-                <th scope="row">Kyro Core (Direto)</th>
-                <td>Tarefas práticas com seus arquivos, documentos e rotinas no celular.</td>
-                <td>Contexto operacional enxuto das frentes ativas e índice local quando precisa.</td>
-                <td>Execução direta e objetiva do pedido à entrega.</td>
+                <th scope="row">Normal</th>
+                <td>Execução direta sobre arquivos, textos, planilhas e pedidos objetivos.</td>
+                <td>Foco na tarefa atual com contexto operacional enxuto e acesso às pastas autorizadas.</td>
+                <td>Resposta rápida e completa, sem etapas extras.</td>
               </tr>
               <tr>
-                <th scope="row">Orquestrador (Equipe)</th>
-                <td>Pedidos amplos com pesquisa, análise e revisão ao mesmo tempo.</td>
-                <td>Coordena frentes em paralelo seguindo o fluxo definido por você.</td>
-                <td>Visão consolidada em menos tempo, sem juntar tudo manualmente.</td>
+                <th scope="row">Orquestrador</th>
+                <td>Projetos maiores que pedem análise, pesquisa e revisão simultâneas.</td>
+                <td>Um líder planeja, coordena até 4 frentes em paralelo e revisa a entrega final.</td>
+                <td>Resultado consolidado em menos tempo, sem juntar partes manualmente.</td>
               </tr>
               <tr>
-                <th scope="row">Modo Temporário (24 h)</th>
-                <td>Consultas avulsas, rascunhos e assuntos fora do seu contexto pessoal.</td>
-                <td>Nenhum perfil, nenhum contexto anterior e nenhuma memória salva.</td>
-                <td>Conversa limpa com limpeza automática em 24 horas.</td>
+                <th scope="row">Chat temporário (24 h)</th>
+                <td>Rascunhos confidenciais, dúvidas avulsas e testes fora do seu contexto.</td>
+                <td>Sem perfil, sem memórias, fora do histórico e com ZDR + TEE por padrão.</td>
+                <td>Privacidade imediata com remoção automática em 24 horas ou em um toque.</td>
               </tr>
             </tbody>
           </table>
@@ -285,103 +442,186 @@
       </div>
     </section>
 
-    <section id="telas" class="section">
+    <section id="telas" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow mono">03 · O aplicativo por dentro</p>
+          <p class="eyebrow mono">04 · O aplicativo por dentro</p>
           <h2>Interface escura feita para leitura e uso com uma mão.</h2>
           <p class="section-intro">
-            Sem distrações visuais, sem roxo genérico e sem poluição na tela. Toque em uma captura para ampliar.
+            Capturas reais do aplicativo Android na paleta Marfim &amp; Grafite: zero poluição visual, foco no conteúdo e
+            controles ao alcance do polegar. Toque em qualquer tela para ampliar.
           </p>
         </div>
 
         <div class="gallery-grid">
           <figure class="screen-card">
             <button type="button" class="screen-trigger" data-index="0" aria-label="Ampliar captura: Tela inicial limpa">
-              <img src="assets/screenshots/01-inicio.png" alt="Tela inicial do Yukitopus com saudação clara e atalhos rápidos." width="1080" height="2400" loading="lazy" />
+              <img src="assets/screenshots/01-inicio.png" alt="Tela inicial do Yukitopus com saudação curta, contador de rotinas e memórias e três atalhos rápidos." width="1080" height="2400" loading="lazy" />
             </button>
             <figcaption>
               <span class="mono step-num">01</span>
               <strong>Tela inicial limpa</strong>
-              <span class="caption-desc">Atalhos rápidos para começar tarefas em um toque e barra de comando ao alcance do polegar.</span>
+              <span class="caption-desc">Atalhos rápidos para começar em um toque e barra de comando pensada para o polegar.</span>
             </figcaption>
           </figure>
 
           <figure class="screen-card">
-            <button type="button" class="screen-trigger" data-index="1" aria-label="Ampliar captura: Perfil básico em conversa">
-              <img src="assets/screenshots/02-onboarding-conversa.png" alt="Conversa inicial configurando nome, idioma e preferências com aviso discreto de perfil salvo." width="1080" height="2400" loading="lazy" />
+            <button type="button" class="screen-trigger" data-index="1" aria-label="Ampliar captura: Quatro modos de execução">
+              <img src="assets/screenshots/02-modos-execucao.png" alt="Seletor inferior exibindo os quatro modos: Yuki Agent, Normal, Orquestrador e Chat temporário de 24 horas." width="1080" height="2400" loading="lazy" />
             </button>
             <figcaption>
               <span class="mono step-num">02</span>
-              <strong>Perfil básico em conversa</strong>
-              <span class="caption-desc">Configuração inicial leve em formato de bate-papo, com confirmação imediata de perfil salvo.</span>
+              <strong>Escolha do modo em um toque</strong>
+              <span class="caption-desc">Descrição direta de cada ritmo de trabalho, incluindo ZDR + TEE no Chat temporário.</span>
             </figcaption>
           </figure>
 
           <figure class="screen-card">
-            <button type="button" class="screen-trigger" data-index="2" aria-label="Ampliar captura: Chat temporário de 24 horas">
-              <img src="assets/screenshots/03-chat-temporario.png" alt="Modo temporário mostrando faixa âmbar superior informando que não há memórias e que a conversa expira em 23 horas." width="1080" height="2400" loading="lazy" />
+            <button type="button" class="screen-trigger" data-index="2" aria-label="Ampliar captura: Perfil básico em conversa">
+              <img src="assets/screenshots/03-onboarding-conversa.png" alt="Conversa inicial configurando nome, idioma e preferências com faixa verde confirmando perfil salvo." width="1080" height="2400" loading="lazy" />
             </button>
             <figcaption>
               <span class="mono step-num">03</span>
-              <strong>Chat temporário de 24 horas</strong>
-              <span class="caption-desc">Faixa âmbar visível o tempo todo lembrando que a sessão não guarda memórias e oferece apagar na hora.</span>
+              <strong>Perfil inicial em conversa</strong>
+              <span class="caption-desc">Sem formulários longos: uma troca rápida define o básico e confirma o salvamento na hora.</span>
             </figcaption>
           </figure>
 
           <figure class="screen-card">
-            <button type="button" class="screen-trigger" data-index="3" aria-label="Ampliar captura: Conversas e temporários organizados">
-              <img src="assets/screenshots/04-organizacao-drawer.png" alt="Menu lateral separando conversas normais e aba de temporários com contagem regressiva e botão Limpar tudo." width="1080" height="2400" loading="lazy" />
+            <button type="button" class="screen-trigger" data-index="3" aria-label="Ampliar captura: Execução estruturada com tabela">
+              <img src="assets/screenshots/04-execucao-estruturada.png" alt="Conversa no modo Orquestrador com quatro ações concluídas, tabela comparativa e lista de recomendações." width="1080" height="2400" loading="lazy" />
             </button>
             <figcaption>
               <span class="mono step-num">04</span>
-              <strong>Tudo separado e fácil de achar</strong>
-              <span class="caption-desc">Abas distintas para conversas fixas e temporárias, com contagem regressiva e limpeza em um toque.</span>
+              <strong>Entrega limpa com tabela</strong>
+              <span class="caption-desc">Etapas recolhidas em um resumo discreto e quadro comparativo legível na tela do celular.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card">
+            <button type="button" class="screen-trigger" data-index="4" aria-label="Ampliar captura: Palácio de Memórias interativo">
+              <img src="assets/screenshots/05-palacio-memorias.png" alt="Mapa visual interativo do Palácio de Memórias exibindo memórias e rotinas ligadas com filtros por frente." width="1080" height="2400" loading="lazy" />
+            </button>
+            <figcaption>
+              <span class="mono step-num">05</span>
+              <strong>Palácio de Memórias</strong>
+              <span class="caption-desc">Mapa visual e lista das suas memórias e rotinas, com filtros e ligações manuais ou automáticas.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card">
+            <button type="button" class="screen-trigger" data-index="5" aria-label="Ampliar captura: Painel de uso e custo">
+              <img src="assets/screenshots/06-consumo-openrouter.png" alt="Painel de uso e custo OpenRouter com filtros por período, modo e modelo, gráfico diário e reaproveitamento de contexto." width="1080" height="2400" loading="lazy" />
+            </button>
+            <figcaption>
+              <span class="mono step-num">06</span>
+              <strong>Painel de uso e custo</strong>
+              <span class="caption-desc">Filtre por período, modo e modelo para acompanhar gastos totais, tokens e economia de cache.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card">
+            <button type="button" class="screen-trigger" data-index="6" aria-label="Ampliar captura: Chat temporário de 24 horas">
+              <img src="assets/screenshots/07-chat-temporario.png" alt="Chat temporário com faixa âmbar superior indicando ZDR + TEE, ausência de memórias e expiração automática em 23 horas." width="1080" height="2400" loading="lazy" />
+            </button>
+            <figcaption>
+              <span class="mono step-num">07</span>
+              <strong>Chat temporário de 24 h</strong>
+              <span class="caption-desc">Faixa âmbar permanente avisando que nada entra no histórico e botão para apagar imediatamente.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card">
+            <button type="button" class="screen-trigger" data-index="7" aria-label="Ampliar captura: Menu lateral organizado">
+              <img src="assets/screenshots/08-organizacao-drawer.png" alt="Menu lateral separando conversas fixas com etiquetas Yuki e Orq, aba de temporários, atalho para o Palácio de Memórias e status Cofre protegido." width="1080" height="2400" loading="lazy" />
+            </button>
+            <figcaption>
+              <span class="mono step-num">08</span>
+              <strong>Tudo separado e visível</strong>
+              <span class="caption-desc">Conversas identificadas por modo, aba própria para temporários e acesso direto ao Palácio de Memórias.</span>
             </figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <section id="seguranca" class="section section-alt">
+    <section id="seguranca" class="section">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow mono">04 · FlowGuard, privacidade e validações</p>
-          <h2>Proteção simples de entender e rigor comprovado em testes.</h2>
+          <p class="eyebrow mono">05 · FlowGuard, privacidade e validações</p>
+          <h2>Você vê exatamente o que vai acontecer antes de autorizar.</h2>
           <p class="section-intro">
-            O <strong>FlowGuard</strong> acompanha em segundo plano quando uma conversa acessa informações privadas ou
-            conteúdo externo e exige sua confirmação explícita antes de ações arriscadas — protegendo contra vazamentos
-            acidentais sem travar o uso normal.
+            O <strong>FlowGuard</strong> acompanha em tempo real quando uma conversa lê dados privados ou conteúdo
+            externo e pausa ações sensíveis até a sua aprovação explícita — protegendo seus arquivos sem interromper o
+            uso comum.
           </p>
+        </div>
+
+        <div class="flowguard-spotlight">
+          <figure class="spotlight-media">
+            <button type="button" class="screen-trigger spotlight-trigger" data-index="8" aria-label="Ampliar captura: Aprovação FlowGuard em tempo real">
+              <img
+                src="assets/screenshots/09-flowguard-aprovacao.png"
+                alt="Cartão de aprovação do FlowGuard mostrando risco médio, backup automático, prévia exata do arquivo resumo_entrega.md e botões Negar e Permitir agora."
+                width="1080"
+                height="2400"
+                loading="lazy"
+              />
+            </button>
+          </figure>
+
+          <div class="spotlight-copy">
+            <p class="eyebrow mono">09 · Destaque · FlowGuard em ação</p>
+            <h3>Revisão legível, backup automático e decisão em um toque.</h3>
+            <p class="panel-desc">
+              Em vez de confiar às cegas no assistente, toda gravação, alteração relevante ou saída com risco recebe
+              um cartão direto na tela — com classificação de risco, aviso de backup automático, prévia literal do
+              conteúdo e opção de pedir uma explicação simples antes de decidir.
+            </p>
+            <ul class="spotlight-list">
+              <li>
+                <strong>Prévia antes de gravar:</strong> você confere nome do arquivo, tamanho e texto exato antes da alteração.
+              </li>
+              <li>
+                <strong>Risco sinalizado com clareza:</strong> aviso visual imediato quando uma ação pede atenção extra ou envolve dados privados.
+              </li>
+              <li>
+                <strong>Decisão sem ambiguidade:</strong> escolha entre <em>Negar</em> ou <em>Permitir agora</em> sem travar o restante do aplicativo.
+              </li>
+            </ul>
+            <button type="button" class="btn btn-secondary btn-sm spotlight-zoom" data-index="8">
+              Ampliar captura do FlowGuard
+            </button>
+          </div>
         </div>
 
         <div class="pillars-grid">
           <article class="pillar">
             <h3>FlowGuard no controle</h3>
             <p>
-              Você decide sempre que uma ação envolve enviar dados sensíveis ou alterar algo importante, com leitura
-              clara do que será feito antes de confirmar.
+              Ações sensíveis param com explicação clara do motivo e da alteração proposta — você mantém a palavra final
+              sobre seus arquivos e saídas externas.
             </p>
           </article>
           <article class="pillar">
             <h3>Seus dados ficam com você</h3>
             <p>
-              Histórico, preferências e acesso às pastas autorizadas permanecem no aparelho. Sem conta obrigatória em
+              Histórico, preferências, memórias e pastas autorizadas permanecem no aparelho. Sem conta obrigatória em
               servidor próprio e com limpeza em um toque.
             </p>
           </article>
           <article class="pillar">
-            <h3>Sua chave, seu controle de gasto</h3>
+            <h3>Sua chave, seu painel de gastos</h3>
             <p>
-              Conecte sua própria chave OpenRouter sem mensalidade escondida. O consumo aparece em tempo real e pausa
-              com aviso se uma tarefa longa passar do esperado.
+              Conecte sua própria chave OpenRouter sem mensalidade escondida. Filtre o consumo por período, modo e
+              modelo para saber exatamente para onde vai cada centavo.
             </p>
           </article>
           <article class="pillar">
             <h3>Leve e responsivo</h3>
             <p>
-              Sem animações pesadas nem telas poluídas. Pensado para abrir rápido e manter boa fluidez mesmo em
-              celulares mais modestos.
+              Animações contidas, carregamento enxuto e navegação fluida pensados para responder rápido mesmo em
+              aparelhos Android mais modestos.
             </p>
           </article>
         </div>
@@ -398,29 +638,34 @@
             </thead>
             <tbody>
               <tr>
-                <th scope="row">Suíte de regressão em 3 camadas</th>
-                <td class="mono num-ok">12/12 PASS</td>
-                <td>Verificação contínua de lógica, aparelho, integração local e build otimizado.</td>
+                <th scope="row">Suíte de regressão (v4.7.0)</th>
+                <td class="mono num-ok">11/11 PASS</td>
+                <td>Checagem completa de lógica, aparelho, integração local, física visual e build otimizado.</td>
               </tr>
               <tr>
                 <th scope="row">Testes unitários automatizados</th>
-                <td class="mono num-ok">144/144 PASS</td>
-                <td>Zero falhas, zero erros e zero casos pulados na bateria determinística.</td>
+                <td class="mono num-ok">178/178 PASS</td>
+                <td>Zero falhas, zero erros e zero casos pulados em todas as baterias determinísticas.</td>
               </tr>
               <tr>
                 <th scope="row">Testes no Android 15</th>
-                <td class="mono num-ok">22/22 PASS</td>
-                <td>Persistência, migrações, índice por tema e limpeza de sessões temporárias.</td>
+                <td class="mono num-ok">31/31 PASS</td>
+                <td>Persistência, migrações, busca por tema, painel de uso e isolamento de sessões temporárias.</td>
               </tr>
               <tr>
-                <th scope="row">Abertura a frio (build otimizado)</th>
-                <td class="mono num-ok">538 ms (~0,5 s)</td>
-                <td>Inicialização rápida medida em emulador Android 15.</td>
+                <th scope="row">Reaproveitamento de contexto</th>
+                <td class="mono num-ok">75%–96% cache</td>
+                <td>Economia consistente em conversas contínuas sem perder qualidade na resposta.</td>
+              </tr>
+              <tr>
+                <th scope="row">Abertura a frio e tamanho</th>
+                <td class="mono num-ok">558 ms · 9,48 MiB</td>
+                <td>Medido em build otimizado no Android 15, com foco em leveza e fluidez.</td>
               </tr>
               <tr>
                 <th scope="row">Estabilidade</th>
                 <td class="mono num-ok">Zero crashes</td>
-                <td>Sem travamentos nas baterias automatizadas e de uso.</td>
+                <td>Sem travamentos ou encerramentos inesperados nas baterias automatizadas e de uso.</td>
               </tr>
             </tbody>
           </table>
@@ -428,19 +673,20 @@
       </div>
     </section>
 
-    <section id="lancamento" class="section">
+    <section id="lancamento" class="section section-alt">
       <div class="container launch-box">
         <div>
-          <p class="eyebrow mono">05 · Próximos passos</p>
+          <p class="eyebrow mono">06 · Próximos passos</p>
           <h2>Em preparação para a Google Play Store.</h2>
           <p class="section-intro">
-            O Yukitopus está em etapa final de preparação para lançamento fechado no Android pela <strong>YuLiNi Labs</strong>.
-            No horizonte do produto estão um espaço visual para organizar memórias e rotinas e, mais adiante, uma versão
-            dedicada para computador mantendo seu contexto e organização portáveis.
+            O Yukitopus está na reta final de preparação para lançamento no Android pela <strong>YuLiNi Labs</strong>.
+            O Palácio de Memórias interativo e o painel de consumo já estão integrados ao aplicativo — os próximos
+            marcos são o lançamento na Google Play e, mais adiante, uma versão dedicada para computador mantendo seu
+            contexto portável.
           </p>
         </div>
         <div class="launch-actions">
-          <a class="btn btn-primary" href="#na-pratica">Rever exemplos de uso</a>
+          <a class="btn btn-primary" href="#na-pratica">Rever casos de uso</a>
           <a class="btn btn-secondary" href="https://github.com/thgyuji/yukitopus-showcase">Ver repositório da vitrine</a>
         </div>
       </div>
@@ -458,6 +704,7 @@
       </div>
       <div class="footer-links mono">
         <a href="#na-pratica">Na prática</a>
+        <a href="#exemplos">Exemplos</a>
         <a href="#modos">Modos</a>
         <a href="#telas">Telas</a>
         <a href="#seguranca">Segurança</a>
